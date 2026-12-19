@@ -1,0 +1,15 @@
+# Blueprint de Render (infraestructura como codigo).
+# Alternativa a la configuracion manual desde el panel web.
+services:
+  - type: web
+    name: sur-salud-citas
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health
+    autoDeploy: true
+    envVars:
+      - key: SEED_ENABLED
+        value: "true"
+      - key: H2_CONSOLE_ENABLED
+        value: "true"

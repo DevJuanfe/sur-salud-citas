@@ -1,0 +1,11 @@
+Sistema de gestion de citas medicas Sur Salud
+Estudiante: Juan Felipe Ardila Salazar
+Docente: Elizabeth Paola Narvaez Paz
+
+Repositorio GitHub: [completar]
+Aplicacion desplegada en Render (Swagger UI): [completar, ej. https://sur-salud-citas.onrender.com/swagger-ui.html]
+Estado del servicio: [completar]/actuator/health
+Consola H2: [completar]/h2-console  (JDBC URL: jdbc:h2:mem:sursalud, usuario: sa, contrasena vacia)
+
+Nota: el plan gratuito de Render suspende el servicio tras 15 minutos sin trafico;
+la primera peticion puede tardar cerca de un minuto en responder.
